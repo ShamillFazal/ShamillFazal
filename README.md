@@ -23,7 +23,6 @@
 
 - 💬 Ask me about web3 (I dare you) 😄
 
-- 👷 I'm currently working on this [Crypto Portfolio Tracker](https://github.com/ShamillFazal/PortfolioTracker)
 
 
 <br>
